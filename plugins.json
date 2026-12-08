@@ -37,7 +37,8 @@
         "downloadUrl": "https://github.com/HelloGaoo/Glimpseon-Earthquake/releases/download/v1.0.0/com.hellogaaoo.earthquake.gplugin",
         "sha256": "646367e5676d127ba02a1460b73cb54249107df762c3a5f887445112a22122b3",
         "publishedAt": "2026-12-08T14:35:00Z"
-      }
+      },
+      "readmeUrl": "https://raw.githubusercontent.com/HelloGaoo/Glimpseon-Earthquake/main/README.md"
     }
   ]
 }
