@@ -1,7 +1,7 @@
 {
   "name": "Glimpseon \u63D2\u4EF6\u7D22\u5F15",
   "apiVersion": 1,
-  "updatedAt": "2026-12-20T09:01:15Z",
+  "updatedAt": "2026-12-20T09:02:49Z",
   "plugins": [
     {
       "id": "com.example.sample",
@@ -14,8 +14,8 @@
         "apiVersion": 2,
         "asset": "com.example.sample.gplugin",
         "downloadUrl": "https://github.com/HelloGaoo/Glimpseon-Sample/releases/download/v1.1.0/com.example.sample.gplugin",
-        "sha256": "9c98bf14fb984219bba4501fe882ec16e2658806a544faf4e79424724e7f3c26",
-        "publishedAt": "2026-12-20T09:01:15Z"
+        "sha256": "8c6a4b9499e3fdd21298e80c682bf4fc120dc601f77e15fa8aaf2e1b9582d7bb",
+        "publishedAt": "2026-12-20T09:02:49Z"
       }
     },
     {
